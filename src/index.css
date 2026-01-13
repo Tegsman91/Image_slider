@@ -5,3 +5,24 @@
   align-items: center;
   justify-content: center;
 }
+
+@utility activeDesc {
+  opacity: 1;
+  visibilty: visible;
+}
+
+@utility inactiveDesc {
+  opacity: 0;
+  visibilty: hidden;
+}
+
+@utility activeImg {
+  opacity: 1;
+  visibilty: visible;
+}
+
+@utility inactiveImg {
+  opacity: 0.5;
+  z-index: -2;
+}
+

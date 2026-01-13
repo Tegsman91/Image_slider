@@ -1,8 +1,8 @@
 export const images = [
-    "/images/image1.avif",
-    "/images/image2.avif",
     "/images/image3.avif",
+    "/images/image2.avif",
     "/images/image4.avif",
+    "/images/image1.avif",
 ];
 
 export const descriptions = [

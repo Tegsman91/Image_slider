@@ -4,7 +4,7 @@ import Slider from './components/Slider'
 
 const App = () => {
   return (
-    <div className="min-h-screen centerChild">
+    <div className="h-screen centerChild">
       <Bg />
       <Slider />
     </div>
